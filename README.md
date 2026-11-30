@@ -2,6 +2,19 @@
 
 睡图是一款 Android 胶片相机，取景和换相机体验参考 Dazz Cam。每个复古相机预设组合了调色、画幅、边框和特效，拍摄前可在取景器里预览，也可用同一套效果处理相册照片。
 
+## 界面与效果预览
+
+<p align="center">
+  <img src="docs/screenshots/camera.png" width="280" alt="睡图相机主界面：顶部拍摄选项、底部快门和相机切换入口" />
+  <img src="docs/screenshots/camera-picker.png" width="280" alt="睡图相机架：按类别选择复古相机并调整滤镜强度" />
+</p>
+
+左图是拍摄主界面，顶部可调整闪光灯、定时和画幅，底部可设置日期戳、边框、配件和美颜。点右下角「换相机」打开右图的相机架，按分类挑选预设，再用滑杆调整强度。
+
+界面图由项目的 Compose 截图测试渲染；测试环境没有相机画面，因此取景区显示为黑色。下面是项目现有样张中的部分滤镜对比，展示同一张照片经过不同配方处理的结果。
+
+![睡图滤镜对比：原图、数码胶片、一次性、漏光、奶油和日系等效果](docs/screenshots/filter-comparison.jpg)
+
 ## 安装与使用
 
 在 [APK 下载页](https://cloudreve.haowu.fun/s/7Zip) 下载并安装 `Shuitu-*.apk`。支持 Android 8.0 及以上、`arm64-v8a` 或 `armeabi-v7a` 设备，需有相机和 OpenGL ES 3.0。
